@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Archivo, Marcellus } from "next/font/google";
 import "./globals.css";
+import { SectionHead } from "./components/sections/SectionHead";
 
 const marcellus = Marcellus({
       weight: "400",
@@ -9,7 +10,7 @@ const marcellus = Marcellus({
 });
 
 const archivo = Archivo({
-      weight: "400",
+      weight: [ "200", "400"],
       variable: "--font-archivo",
       subsets: ["latin"],
 });
@@ -30,9 +31,22 @@ export default function RootLayout({
       return (
             <html
                   lang="en"
-                  className={`${marcellus.variable} ${archivo.variable}  h-full antialiased`}
+                  className={`${marcellus.variable} ${archivo.variable}  `}
             >
-                  <body className="min-h-full flex flex-col">{children}</body>
+                       
+                  <body className="min-h-full flex flex-col ">
+                        <header>
+                              <SectionHead />
+
+                        </header>
+                        
+                        <main className="">
+
+                        {children}
+                        </main>
+                        
+                        
+                  </body>
             </html>
       );
 }

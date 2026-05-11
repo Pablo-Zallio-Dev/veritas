@@ -3,7 +3,10 @@
 :root {
   --primaryBlue: #001025;
   --secondaryBlue: #1B314E;
+  --itemBlue: #829BBC;
   --blueSky: #EAF1FA;
+  --greyText: #808080;
+  --white: #fff;
   --color-gold: #BF9874;
 }
 
@@ -12,9 +15,11 @@
       /* Backgrounds */
       --color-PrimaryBlue: var(--primaryBlue);
       --color-SecondaryBlue: var(--secondaryBlue);
+      --color-ItemBlue: var(--itemBlue);
       --color-BlueSky: var(--blueSky);
-      
-      --color-gold: var(--color-gold);
+      --color-GreyText: var( --greyText);
+      --color-White: var(--white);
+      --color-Gold: var(--color-gold);
 
 
 
@@ -24,3 +29,6 @@
   --font-archivo: var(--font-archivo);
 }
 
+body {
+      box-sizing: border-box;
+}
